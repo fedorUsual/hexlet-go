@@ -1,4 +1,4 @@
-module github.com/fedorUsual/hexlet-go/v2
+module github.com/fedorUsual/hexlet-go
 
 go 1.27.5
 
